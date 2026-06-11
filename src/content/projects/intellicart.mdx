@@ -1,0 +1,29 @@
+---
+title: "IntelliCart"
+description: "An AI-augmented e-commerce ecosystem with semantic discovery and autonomous fraud mitigation."
+date: "2024-09-15"
+tags: ["Python", "FastAPI", "Google Gemini AI", "Qdrant", "PHP", "MySQL"]
+image: "/projects/intellicart.jpg"
+github: "https://github.com"
+---
+
+## The Problem
+Traditional e-commerce platforms often struggle with "dumb" search engines that rely strictly on keywords, leading to poor user discovery and high bounce rates. Additionally, real-time fraud detection is often a reactive rather than proactive process.
+
+## The Solution
+**IntelliCart** evolves traditional retail into a secure, intent-aware, and scalable intelligent platform. It synthesizes a PHP/MySQL core with a high-performance Python microservice architecture to provide a comprehensive intelligence layer.
+
+### Key Features
+- **Semantic Discovery:** Powered by Google Gemini AI and Qdrant VectorDB for high-dimensional vector search, allowing users to find products based on intent rather than just keywords.
+- **Predictive Behavioral Analytics:** Analyzes user patterns to predict future purchasing intent.
+- **Autonomous Fraud Mitigation:** Real-time analysis of transaction patterns to intercept and prevent fraudulent activity before it occurs.
+- **High-Concurrency Orchestration:** Built with FastAPI to handle massive traffic spikes with low latency.
+
+## Architecture
+IntelliCart uses a microservices approach, where the legacy retail core is augmented by a modern AI layer. High-dimensional vectors are stored in Qdrant, enabling sub-millisecond similarity searches for product recommendations and discovery.
+
+## Technical Stack
+- **Backend:** PHP, MySQL (Core), Python, FastAPI (AI Microservices)
+- **AI/ML:** Google Gemini AI, Qdrant VectorDB
+- **Infrastructure:** Docker, RESTful APIs
+---
