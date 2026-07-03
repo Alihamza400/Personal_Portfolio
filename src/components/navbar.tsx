@@ -37,7 +37,7 @@ export default function Navbar() {
 
               <div className="hidden md:flex items-center gap-1">
                 <a
-                  href="#"
+                  href="#hero"
                   className="px-3.5 py-1.5 text-sm font-medium text-neutral-400 hover:text-white transition-colors duration-200 rounded-lg hover:bg-white/[0.04]"
                 >
                   Home
@@ -45,11 +45,11 @@ export default function Navbar() {
 
                 <MenuItem setActive={setActive} active={active} item="Skills">
                   <div className="flex flex-col space-y-3 p-3 w-52">
-                    <HoveredLink href="#">Blockchain Development</HoveredLink>
-                    <HoveredLink href="#">Agentic AI</HoveredLink>
-                    <HoveredLink href="#">Full-Stack Engineering</HoveredLink>
-                    <HoveredLink href="#">Cloud Architecture</HoveredLink>
-                    <HoveredLink href="#">Smart Contract Audit</HoveredLink>
+                    <HoveredLink href="#skills">Blockchain Development</HoveredLink>
+                    <HoveredLink href="#skills">Agentic AI</HoveredLink>
+                    <HoveredLink href="#skills">Full-Stack Engineering</HoveredLink>
+                    <HoveredLink href="#skills">Cloud Architecture</HoveredLink>
+                    <HoveredLink href="#skills">Smart Contract Audit</HoveredLink>
                   </div>
                 </MenuItem>
 
@@ -57,25 +57,25 @@ export default function Navbar() {
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 p-4 w-[540px]">
                     <ProductItem
                       title="Agentic Dex"
-                      href="#"
+                      href="#projects"
                       src="https://assets.aceternity.com/demos/algochurn.webp"
                       description="AI-powered DEX with autonomous arbitrage agents on Ethereum."
                     />
                     <ProductItem
-                      title="IntelliCart"
-                      href="#"
+                      title="AI Digital Employee"
+                      href="#projects"
                       src="https://assets.aceternity.com/demos/tailwindmasterkit.webp"
-                      description="E-commerce platform with semantic AI discovery and fraud mitigation."
+                      description="Autonomous AI agent framework for full-time digital workers."
                     />
                     <ProductItem
                       title="AI Calling System"
-                      href="#"
+                      href="#projects"
                       src="https://assets.aceternity.com/demos/Screenshot+2024-02-21+at+11.51.31%E2%80%AFPM.png"
                       description="Production-grade AI SaaS for intelligent outbound calling."
                     />
                     <ProductItem
                       title="Agentic Learning"
-                      href="#"
+                      href="#projects"
                       src="https://assets.aceternity.com/demos/Screenshot+2024-02-21+at+11.47.07%E2%80%AFPM.png"
                       description="Intelligent learning assistant with automated content generation."
                     />
@@ -84,10 +84,10 @@ export default function Navbar() {
 
                 <MenuItem setActive={setActive} active={active} item="Journey">
                   <div className="flex flex-col space-y-3 p-3 w-52">
-                    <HoveredLink href="#">Professional Experience</HoveredLink>
-                    <HoveredLink href="#">Education</HoveredLink>
-                    <HoveredLink href="#">Certifications</HoveredLink>
-                    <HoveredLink href="#">Timeline</HoveredLink>
+                    <HoveredLink href="#journey">Professional Experience</HoveredLink>
+                    <HoveredLink href="#journey">Education</HoveredLink>
+                    <HoveredLink href="#journey">Certifications</HoveredLink>
+                    <HoveredLink href="#journey">Timeline</HoveredLink>
                   </div>
                 </MenuItem>
               </div>
@@ -163,27 +163,27 @@ export default function Navbar() {
                   className="md:hidden mt-2 rounded-2xl border border-white/[0.06] bg-black/90 backdrop-blur-xl p-4 shadow-2xl"
                 >
                   <div className="flex flex-col gap-1">
-                    <a href="#" onClick={() => setMobileOpen(false)} className="px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Home</a>
+                    <a href="#hero" onClick={() => setMobileOpen(false)} className="px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Home</a>
                     <div className="mt-1 pt-2 border-t border-white/[0.06]">
                       <p className="px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-500">Skills</p>
-                      <a href="#" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Blockchain Development</a>
-                      <a href="#" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Agentic AI</a>
-                      <a href="#" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Full-Stack Engineering</a>
-                      <a href="#" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Cloud Architecture</a>
+                      <a href="#skills" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Blockchain Development</a>
+                      <a href="#skills" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Agentic AI</a>
+                      <a href="#skills" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Full-Stack Engineering</a>
+                      <a href="#skills" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Cloud Architecture</a>
                     </div>
                     <div className="mt-1 pt-2 border-t border-white/[0.06]">
                       <p className="px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-500">Projects</p>
-                      <a href="#" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Agentic Dex</a>
-                      <a href="#" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">IntelliCart</a>
-                      <a href="#" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">AI Calling System</a>
-                      <a href="#" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Agentic Learning</a>
+                      <a href="#projects" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Agentic Dex</a>
+                      <a href="#projects" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">AI Digital Employee</a>
+                      <a href="#projects" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">AI Calling System</a>
+                      <a href="#projects" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Agentic Learning</a>
                     </div>
                     <div className="mt-1 pt-2 border-t border-white/[0.06]">
                       <p className="px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-500">Journey</p>
-                      <a href="#" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Professional Experience</a>
-                      <a href="#" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Education</a>
-                      <a href="#" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Certifications</a>
-                      <a href="#" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Timeline</a>
+                      <a href="#journey" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Professional Experience</a>
+                      <a href="#journey" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Education</a>
+                      <a href="#journey" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Certifications</a>
+                      <a href="#journey" onClick={() => setMobileOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm text-neutral-400 hover:text-white hover:bg-white/[0.04] transition-all duration-200">Timeline</a>
                     </div>
                     <div className="mt-1 pt-2 border-t border-white/[0.06]">
                       <p className="px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-500">Resume</p>

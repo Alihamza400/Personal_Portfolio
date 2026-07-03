@@ -59,18 +59,20 @@ const projectsData: ProjectDetail[] = [
     icon: projectIcons[1],
     color: projectColors[1],
     tags: [
+      { label: "Claude Code", category: "ai" },
+      { label: "Obsidian", category: "tools" },
       { label: "Python", category: "backend" },
-      { label: "FastAPI", category: "backend" },
-      { label: "Gemini AI", category: "ai" },
-      { label: "Qdrant", category: "ai" },
-      { label: "PHP", category: "backend" },
-      { label: "MySQL", category: "backend" },
+      { label: "MCP Server", category: "ai" },
+      { label: "Playwright", category: "tools" },
       { label: "Docker", category: "devops" },
+      { label: "Oracle Cloud", category: "devops" },
+      { label: "Odoo", category: "backend" },
     ],
     stack: [
-      { category: "Backend", items: ["PHP", "MySQL", "Python", "FastAPI"] },
-      { category: "AI/ML", items: ["Google Gemini AI", "Qdrant VectorDB"] },
-      { category: "Infrastructure", items: ["Docker", "RESTful APIs"] },
+      { category: "Brain", items: ["Claude Code", "Ralph Wiggum Loop", "Stop Hook"] },
+      { category: "Memory", items: ["Obsidian Vault", "Markdown", "Git Sync"] },
+      { category: "Watchers", items: ["Python", "Playwright", "Gmail API"] },
+      { category: "Actions", items: ["MCP Servers", "Email", "Browser", "Filesystem"] },
     ],
     github: "https://github.com/alihamza400/",
   },
@@ -120,6 +122,7 @@ const categoryColors: Record<string, string> = {
   frontend: "border-blue-500/25 text-blue-300 bg-blue-500/[0.06] hover:border-blue-500/40 hover:text-blue-200 hover:bg-blue-500/[0.1]",
   backend: "border-emerald-500/25 text-emerald-300 bg-emerald-500/[0.06] hover:border-emerald-500/40 hover:text-emerald-200 hover:bg-emerald-500/[0.1]",
   devops: "border-amber-500/25 text-amber-300 bg-amber-500/[0.06] hover:border-amber-500/40 hover:text-amber-200 hover:bg-amber-500/[0.1]",
+  tools: "border-rose-500/25 text-rose-300 bg-rose-500/[0.06] hover:border-rose-500/40 hover:text-rose-200 hover:bg-rose-500/[0.1]",
 };
 
 export default function Projects() {
@@ -159,7 +162,6 @@ export default function Projects() {
           {[
             { value: 3, label: "Projects Built", suffix: "+" },
             { value: 20, label: "Technologies Used", suffix: "+" },
-            { value: 100, label: "Cloud Deployed", suffix: "%" },
             { value: 4, label: "AI Models Integrated", suffix: "+" },
           ].map((stat) => (
             <div

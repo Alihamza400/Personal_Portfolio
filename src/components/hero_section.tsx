@@ -7,7 +7,7 @@ import { CometCard } from "./ui/comet-card";
 
 export default function HeroSection() {
   return (
-    <div className="relative flex flex-col items-center justify-center h-screen overflow-hidden bg-slate-950">
+    <div id="hero" className="relative flex flex-col items-center justify-center h-screen overflow-hidden bg-slate-950">
       {/* Full‑screen particles */}
       <SparklesCore
         id="hero-sparkles"

@@ -1,0 +1,34 @@
+---
+title: "Digital AI Employee"
+description: "Local-first autonomous FTE framework — Claude Code for reasoning, Obsidian vault as the dashboard/memory, and Python watchers with MCP servers for 24/7 personal and business automation."
+date: "2026-01-07"
+tags: ["Claude Code", "Obsidian", "Python", "MCP Server", "Playwright", "Docker", "Oracle Cloud", "Odoo"]
+image: "/projects/digital-ai-employee.jpg"
+github: "https://github.com"
+---
+
+## The Problem
+Personal and business automation relies on rigid scripts and chatbots that wait for input. They cannot proactively manage email, WhatsApp, banking, social media, and project tasks as a cohesive 24/7 worker. Existing tools lack persistent memory, autonomous reasoning, and human-in-the-loop approval workflows.
+
+## The Solution
+**Digital AI Employee** is a local-first, agent-driven framework where Claude Code serves as the reasoning engine, Obsidian acts as the long-term memory and dashboard, and lightweight Python watcher scripts trigger autonomous workflows. The agent proactively manages personal affairs (Gmail, WhatsApp, Bank) and business operations (Social Media, Payments, Tasks) using MCP servers for external actions.
+
+### Key Features
+- **Obsidian Vault as Data Store:** All state, tasks, and knowledge live in a local Markdown vault — `/Inbox`, `/Needs_Action`, `/Plans`, `/Pending_Approval`, `/Done` — keeping data local and accessible.
+- **Watcher Architecture:** Lightweight Python sentinel scripts monitor Gmail, WhatsApp, and filesystem changes, writing new items as `.md` files into `/Needs_Action` to wake the agent.
+- **Ralph Wiggum Loop:** A Stop-hook pattern that keeps Claude Code iterating until multi-step tasks are complete, solving the "lazy agent" problem.
+- **MCP Server Integration:** Model Context Protocol servers give the agent hands — sending emails, posting to social media, interacting with payment portals, and querying accounting systems.
+- **Human-in-the-Loop:** Sensitive actions (payments, sending messages) require approval — the agent writes approval request files and waits until the user moves them to `/Approved`.
+- **Cloud + Local Delegation:** Cloud VM (Oracle/AWS) handles email triage and social drafts 24/7; local machine owns approvals, WhatsApp sessions, and final send actions, synced via a Git-backed vault.
+
+## Architecture
+The system follows a Perception → Reasoning → Action pipeline. Python watcher scripts (Gmail, WhatsApp, filesystem) continuously monitor inputs and create action files in the Obsidian vault's `/Needs_Action` folder. Claude Code, pointed at the vault, reads tasks, creates execution plans in `/Plans`, and invokes MCP servers to act. For sensitive operations, the agent writes approval requests to `/Pending_Approval` and waits for user sign-off. The entire vault syncs between local and cloud via Git, with secrets and credentials excluded from sync.
+
+## Technical Stack
+- **Brain:** Claude Code (reasoning engine)
+- **Memory/Dashboard:** Obsidian vault (local Markdown)
+- **Watchers:** Python, Playwright, Gmail API
+- **Actions:** MCP Servers (email, browser, filesystem, calendar)
+- **Infrastructure:** Docker, Oracle Cloud, Git sync
+- **Accounting:** Odoo Community (self-hosted, integrated via MCP)
+---

@@ -10,10 +10,10 @@ export const resumeData = {
   skills: {
     frontend: ["React.js", "JavaScript", "HTML", "CSS", "Tailwind CSS", "Framer Motion"],
     backend: ["Python", "FastAPI", "Node.js", "PHP", "PostgreSQL", "MySQL", "MongoDB"],
-    cloud: [],
+    cloud: ["Oracle Cloud", "AWS"],
     blockchain: ["Solidity", "Web3.js", "Ethers.js", "Hardhat", "Ganache", "Remix IDE", "Ethereum (Merkle Patricia Trie)"],
     ai: ["OpenAI Agents SDK", "MCP Server", "GPT-4o", "Google Gemini AI", "Qdrant VectorDB", "Vapi.ai", "Prompt Engineering"],
-    tools: ["VS Code", "Cursor", "Antigravity", "Claude Code", "GitHub", "Git", "Docker"],
+    tools: ["VS Code", "Cursor", "Antigravity", "Claude Code", "GitHub", "Git", "Docker", "Obsidian", "Playwright"],
   },
   experience: [
     {
@@ -56,9 +56,9 @@ export const resumeData = {
       link: "/projects/agentic-dex",
     },
     {
-      name: "IntelliCart",
-      description: "AI-augmented e-commerce platform featuring Gemini-powered semantic discovery and autonomous fraud mitigation.",
-      link: "/projects/intellicart",
+      name: "Digital AI Employee",
+      description: "Local-first autonomous FTE framework using Claude Code for reasoning, Obsidian vault for memory/dashboard, and Python watchers with MCP servers for 24/7 personal and business task execution.",
+      link: "/projects/digital-ai-employee",
     },
     {
       name: "AI Calling System",
